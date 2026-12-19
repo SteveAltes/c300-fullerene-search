@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: >-
+  Please cite the commit consulted and retain the contribution statement.
+  Steve Altes and Remy Altes directed the research. Perplexity Computer
+  developed the mathematics, wrote the proofs, code and manuscript, ran
+  the computations and performed the initial self-review.
+title: "Ordinary transmission ties in four asymmetric 300-vertex fullerenes"
+authors:
+  - family-names: Altes
+    given-names: Steve
+  - family-names: Altes
+    given-names: Remy
+date-released: 2026-12-18
+repository-code: "https://github.com/SteveAltes/c300-fullerene-search"
+abstract: >-
+  Four nonisomorphic asymmetric fullerenes on 300 vertices have 288
+  distinct transmissions. Coq certificates establish finite graph
+  properties and reject 483 specified constructions. A separate,
+  nonexhaustive computation found no transmission-irregular example.
+  The maximum at order 300 is not determined.
+keywords:
+  - fullerene graphs
+  - transmission irregularity
+  - Wiener complexity
+  - distance profiles
+  - formal verification
+  - Coq

@@ -1,0 +1,21 @@
+# Data reproduced byte for byte by make data
+/results/
+/samples/
+# C++ search products
+/search
+/search_scalar
+/scratch/
+/replay/
+*.u64
+# Coq, Python and LaTeX products
+*.vo
+*.vos
+*.vok
+*.glob
+*.aux
+.lia.cache
+__pycache__/
+*.pyc
+research-note.log
+research-note.out
+research-note.pdf

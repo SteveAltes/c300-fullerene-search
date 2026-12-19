@@ -1,0 +1,36 @@
+{
+  "jobs": 70,
+  "phases": 107,
+  "presentations": 90168040,
+  "scored_by_profiles": 81160470,
+  "scored_by_closed_neighborhoods": 9007570,
+  "unscored_presentations": 0,
+  "global_distinct_multiset_fingerprints": 36419271,
+  "best_distinct_transmissions": 288,
+  "presentations_at_best": 71,
+  "peak_classes": {
+    "A": 13,
+    "B": 30,
+    "C": 14,
+    "D": 14
+  },
+  "presentations_at_300": 0,
+  "record_events": 832,
+  "cpp_bfs_rechecks": 9812,
+  "independently_audited_phase_winners": 107,
+  "full300": {
+    "jobs": 28,
+    "presentations": 67910383,
+    "best": 288
+  },
+  "mid300": {
+    "jobs": 20,
+    "presentations": 14980762,
+    "best": 288
+  },
+  "cone300": {
+    "jobs": 22,
+    "presentations": 7276895,
+    "best": 283
+  }
+}

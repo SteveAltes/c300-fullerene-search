@@ -1,0 +1,4 @@
+# Preserve exact file hashes on every platform.
+* -text
+*.v linguist-language=Coq
+*.zip binary

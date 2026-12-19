@@ -1,0 +1,115 @@
+coqc Certificate.v
+coqc Family.v
+coqc Reference.v
+coqc MapProof.v
+coqc CageB.v
+coqc CageC.v
+coqc CageD.v
+coqc Stress.v
+coqc Control.v
+coqc Batch.v
+coqc Bound.v
+coqc Invariants.v
+coqc Four.v
+coqc Rigidity.v
+coqc Profiles.v
+coqc Link.v
+coqc Contrast.v
+coqchk -bytecode-compiler yes -o Certificate Family Batch Reference MapProof Bound Link Invariants CageB CageC CageD Four Stress Rigidity Profiles Control Contrast
+Checking library: Certificate
+  checking cst:Certificate.matrix_sound
+  checking cst:Certificate.count_sound
+  checking cst:Certificate.full_score
+  checking cst:Certificate.deletion_sound
+  checking cst:Certificate.cage_sound
+Checking library: Control
+  checking cst:Control.certified_cage
+  checking cst:Control.certified_distances
+  checking cst:Control.certified_count
+  checking cst:Control.certified_tie
+  checking cst:Control.not_irregular
+Checking library: Family
+  checking cst:Family.rejects_sound
+  checking cst:Family.scan_sound
+Checking library: Batch
+  checking cst:Batch.family_size
+  checking cst:Batch.search_check
+  checking cst:Batch.family_rejected
+Checking library: CageD
+  checking cst:CageD.certified_cage
+  checking cst:CageD.certified_distances
+  checking cst:CageD.certified_count
+  checking cst:CageD.certified_tie
+  checking cst:CageD.not_irregular
+Checking library: CageC
+  checking cst:CageC.certified_cage
+  checking cst:CageC.certified_distances
+  checking cst:CageC.certified_count
+  checking cst:CageC.certified_tie
+  checking cst:CageC.not_irregular
+Checking library: CageB
+  checking cst:CageB.certified_cage
+  checking cst:CageB.certified_distances
+  checking cst:CageB.certified_count
+  checking cst:CageB.certified_tie
+  checking cst:CageB.not_irregular
+Checking library: Reference
+  checking cst:Reference.certified_cage
+  checking cst:Reference.certified_distances
+  checking cst:Reference.certified_count
+  checking cst:Reference.certified_tie
+  checking cst:Reference.not_irregular
+Checking library: MapProof
+  checking cst:MapProof.face_sound
+  checking cst:MapProof.data_sound
+Checking library: Invariants
+  checking cst:Invariants.relabel_totals
+  checking cst:Invariants.mass_invariant
+  checking cst:Invariants.separate
+Checking library: Profiles
+  checking cst:Profiles.irregular_separates
+  checking cst:Profiles.every_weight_tied
+  checking cst:Profiles.peak_profile_ties
+Checking library: Contrast
+  checking cst:Contrast.control_is_case_70
+  checking cst:Contrast.control_squares
+  checking cst:Contrast.control_contrast
+  checking cst:Contrast.balanced_pair
+  checking cst:Contrast.two_moments
+Checking library: Rigidity
+  checking cst:Rigidity.all_rigid
+Checking library: Stress
+  checking cst:Stress.rejects_all_zero
+  checking cst:Stress.rejects_wrong_source
+  checking cst:Stress.rejects_overestimate
+  checking cst:Stress.rejects_self_loop
+  checking cst:Stress.rejects_lost_face
+  checking cst:Stress.rejects_empty_bypasses
+  checking cst:Stress.rejects_missing_witness
+Checking library: Four
+  checking cst:Four.only_pairs_in_B
+  checking cst:Four.pairwise_nonisomorphic
+  checking cst:Four.four_examples
+Checking library: Link
+  checking cst:Link.reference_is_case_342
+  checking cst:Link.rejected_in_family
+Checking library: Bound
+  checking cst:Bound.at_least_288
+  checking cst:Bound.histogram
+  checking cst:Bound.diameter
+Modules were successfully checked
+
+CONTEXT SUMMARY
+===============
+
+* Theory: Set is predicative
+
+* Theory: Rewrite rules are not allowed
+
+* Axioms: <none>
+
+* Constants/Inductives relying on type-in-type: <none>
+
+* Constants/Inductives relying on unsafe (co)fixpoints: <none>
+
+* Inductives whose positivity is assumed: <none>
